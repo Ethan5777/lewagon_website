@@ -1,0 +1,9 @@
+.btn-blue {
+  background-color: #1a3a2a;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 5px;
+}
+.btn-purple:hover {
+  background-color: #5b21b6;
+}
